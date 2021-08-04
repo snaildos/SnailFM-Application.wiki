@@ -1,5 +1,5 @@
 # INSTALLATION
-Too install SnailFM Application, it is simple.
+To install SnailFM Application, it is simple.
 Here is the direct link.
 
 # LINUX [UNNOFICIAL, USE SNAP]
