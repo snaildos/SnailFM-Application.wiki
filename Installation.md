@@ -2,7 +2,7 @@
 Too install SnailFM Application, it is simple.
 Here is the direct link.
 
-# LINUX
+# LINUX [UNNOFICIAL, USE SNAP]
 LINUX is complicated, but we will go through the same steps.
 Head too the main repo, and click releases.
 [Or, use this hyperlink instead.](https://github.com/snaildos/SnailFM-Application/releases)
